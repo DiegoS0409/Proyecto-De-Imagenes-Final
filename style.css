@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    font-family: "Arial";
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 25px;
+}
+
+.row img {
+    width: 180px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.amarillo {
+    background-color: #f8cb2e;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+.celeste {
+    background-color: #5bbcf9;
+}
+
+.rojo {
+    background-color: #f15c5c;
+}
